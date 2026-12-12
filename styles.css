@@ -1,0 +1,9 @@
+body { 
+    background-color: #32af9a; 
+    font-family: Arial, sans-serif; }
+
+table { 
+    border: 1px solid #150b99;
+     border-collapse: collapse; }
+
+th, td { border: 1px solid #333; padding: 6px; }
